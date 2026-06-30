@@ -1,0 +1,10 @@
+{
+  "name": "Grovebound",
+  "short_name": "Grovebound",
+  "description": "A habit-forming choose-your-own-adventure app.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#102019",
+  "theme_color": "#14251e",
+  "icons": []
+}

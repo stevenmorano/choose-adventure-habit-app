@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#14251e">
+    <title>Grovebound</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <main class="app-main" aria-live="polite"></main>
+      <nav class="bottom-nav" aria-label="Primary">
+        <button class="nav-item is-active" data-view="today" type="button">
+          <span class="nav-icon">*</span>
+          Today
+        </button>
+        <button class="nav-item" data-view="story" type="button">
+          <span class="nav-icon">[]</span>
+          Story
+        </button>
+        <button class="nav-item" data-view="habits" type="button">
+          <span class="nav-icon">OK</span>
+          Habits
+        </button>
+        <button class="nav-item" data-view="progress" type="button">
+          <span class="nav-icon">o</span>
+          Path
+        </button>
+      </nav>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
